@@ -46,7 +46,7 @@ jobs:
       - name: "Compilar y Subir imagen de Docker"
         env:
           REGISTRY: ${{ steps.login-ecr-publico.outputs.registry }}
-        uses: docker/build-push-action@3b5e8027fcad23fda98b2e3ac259d8d67585f671 #v4 #v4.0.0
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc #v4 #v7.4.0
         with:
           context: .
           file: ./Dockerfile
@@ -95,7 +95,7 @@ jobs:
           username: oauth2accesstoken
           password: ${{ steps.auth.outputs.access_token }}
       - name: "Compilar y Subir imagen de Docker"
-        uses: docker/build-push-action@3b5e8027fcad23fda98b2e3ac259d8d67585f671 #v4 #v4.0.0
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc #v4 #v7.4.0
         with:
           context: .
           file: ./Dockerfile
@@ -139,7 +139,7 @@ jobs:
           username: ${{ secrets.AZURE_REGISTRY_USERNAME }}
           password: ${{ secrets.AZURE_REGISTRY_PASSWORD }}
       - name: "Compilar y Subir imagen de Docker"
-        uses: docker/build-push-action@3b5e8027fcad23fda98b2e3ac259d8d67585f671 #v4 #v4.0.0
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc #v4 #v7.4.0
         with:
           context: .
           file: ./Dockerfile
